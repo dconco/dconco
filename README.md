@@ -1,6 +1,6 @@
 <div align="center">
 
-  [![Header](./assets/header.webp)](https://www.dconco.tech)
+  [![Header](./assets/header.webp)](https://dconco.net)
 
   <img src="./assets/welcome.webp" width="85%" alt="Welcome - Dave Conco, Full-Stack Architect and Framework Creator" />
 
@@ -372,8 +372,8 @@ Over 88 watched titles plus a growing to-watch queue (Fate/Zero, Bleach: TYBW, H
 
 <div align="center">
   
-  [![Website](https://img.shields.io/badge/🌐_Portfolio-dconco.tech-FF6B6B?style=for-the-badge&logoColor=white)](https://dconco.tech)
-  [![Email](https://img.shields.io/badge/📧_Email-me@dconco.tech-FF6B6B?style=for-the-badge&logoColor=white)](mailto:me@dconco.tech)
+  [![Website](https://img.shields.io/badge/🌐_Portfolio-dconco.net-FF6B6B?style=for-the-badge&logoColor=white)](https://dconco.net)
+  [![Email](https://img.shields.io/badge/📧_Email-me@dconco.net-FF6B6B?style=for-the-badge&logoColor=white)](mailto:me@dconco.net)
   <br>
   [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/@dave_conco)
   [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://facebook.com/daveconco)
