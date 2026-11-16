@@ -83,7 +83,7 @@ const dconco: Developer = {
   
   ### ⚡ **PhpSPA Framework** ⚡
   
-  <a href="https://phpspa.tech">
+  <a href="https://phpspa.vercel.app">
     <img src="https://img.shields.io/badge/PhpSPA-Revolutionary%20Framework-FF6B6B?style=for-the-badge&logo=php&logoColor=white&labelColor=2D3748" />
   </a>
 
