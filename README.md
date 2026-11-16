@@ -415,11 +415,7 @@ Over 88 watched titles plus a growing to-watch queue (Fate/Zero, Bleach: TYBW, H
 ---
 
 <div align="center">
-  
+
   ![Footer](./assets/footer.webp)
-  
-  ### 🌈 *"Code is poetry in motion"* 🌈
-  
-  **Made with ❤️ by dconco • © 2026**
-  
+
 </div>
