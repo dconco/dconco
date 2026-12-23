@@ -25,7 +25,7 @@ Open source:
 
 | Project | What it is |
 | --- | --- |
-| [**PhpSPA**](https://github.com/dconco/phpspa) | PHP framework for building single-page applications with a component model |
+| [**PhpSPA**](https://github.com/phpspa-framework) | PHP framework for building single-page applications with a component model |
 | **Rutex AI** | Open-source AI tooling |
 
 ---
@@ -59,7 +59,7 @@ Open source:
 
 ## Selected work
 
-- [PhpSPA](https://github.com/dconco/phpspa): framework for SPA-style development in PHP, with client and validator packages
+- [PhpSPA](https://github.com/phpspa-framework): framework for SPA-style development in PHP, with client and validator packages
 - [phpspa-client](https://github.com/dconco/phpspa-client) and [phpspa-validator](https://github.com/dconco/phpspa-validator): companion packages for PhpSPA
 - [Spyrochat](https://github.com/spyrochat/spyrochat): messaging platform created by Dconco Systems
 - Product and client work is showcased at [dconco.net](https://dconco.net)
