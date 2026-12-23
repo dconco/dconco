@@ -4,6 +4,13 @@
 
 <a href="https://dconco.net"><img src="https://dconco.net/assets/composite-client-colour.jpg" width="100%" alt="Dconco Systems client product screens" /></a>
 
+<p align="center">
+  <a href="https://github.com/dconco?tab=followers"><img src="https://img.shields.io/github/followers/dconco?style=flat&color=18b957&labelColor=0D1117&logo=github" alt="Followers" /></a>
+  <a href="https://wakatime.com/@0517f493-dfd0-4a97-8bab-04314ad333e1"><img src="https://wakatime.com/badge/user/0517f493-dfd0-4a97-8bab-04314ad333e1.svg?style=flat" alt="Total coding time" /></a>
+  <img src="https://komarev.com/ghpvc/?username=dconco&color=18b957&style=flat&label=PROFILE+VIEWS" alt="Profile views" />
+  <a href="https://github.com/dconco?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https://api.github.com/users/dconco&query=$.public_repos&label=Repositories&color=18b957&labelColor=0D1117&style=flat&logo=git&logoColor=white" alt="Repositories" /></a>
+</p>
+
 Dconco Systems is a software studio backed by Spyrochat Technologies, a registered Nigerian technology company.
 
 We build and ship complete products: web platforms, APIs and Android apps, from interface design through backend, database, deployment and maintenance after launch. Alongside our own products, we build websites, apps and custom software for clients.
