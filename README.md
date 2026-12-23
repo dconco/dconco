@@ -2,6 +2,8 @@
 
 **Software studio · Nigeria (remote) · [dconco.net](https://dconco.net)**
 
+<a href="https://dconco.net"><img src="https://dconco.net/assets/composite-client-colour.jpg" width="100%" alt="Dconco Systems client product screens" /></a>
+
 Dconco Systems is a software studio backed by Spyrochat Technologies, a registered Nigerian technology company.
 
 We build and ship complete products: web platforms, APIs and Android apps, from interface design through backend, database, deployment and maintenance after launch. Alongside our own products, we build websites, apps and custom software for clients.
@@ -27,6 +29,16 @@ Open source:
 | --- | --- |
 | [**PhpSPA**](https://github.com/phpspa-framework) | PHP framework for building single-page applications with a component model |
 | **Rutex AI** | Open-source AI tooling |
+
+<p align="center">
+  <img src="https://dconco.net/assets/spyro-hero.jpg" width="280" alt="Spyrochat" />
+  <img src="https://dconco.net/assets/blankslip-feature.jpg" width="280" alt="Blankslip" />
+</p>
+
+<p align="center">
+  <img src="https://dconco.net/assets/animeshow-hero.jpg" width="280" alt="AnimeShow" />
+  <img src="https://dconco.net/assets/phpspa-hero.jpg" width="280" alt="PhpSPA" />
+</p>
 
 ---
 
@@ -63,15 +75,6 @@ Open source:
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat&logo=jetpackcompose&logoColor=white)
 ![React Native](https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
-
----
-
-## Selected work
-
-- [PhpSPA](https://github.com/phpspa-framework): framework for SPA-style development in PHP, with client and validator packages
-- [phpspa-client](https://github.com/dconco/phpspa-client) and [phpspa-validator](https://github.com/dconco/phpspa-validator): companion packages for PhpSPA
-- [Spyrochat](https://github.com/spyrochat/spyrochat): messaging platform created by Dconco Systems
-- Product and client work is showcased at [dconco.net](https://dconco.net)
 
 ---
 
